@@ -1,0 +1,1 @@
+# StrukturData-Q1-2501010359-I-Wayan-Bayu-Kusumadinatha-AA
